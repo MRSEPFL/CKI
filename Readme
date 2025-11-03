@@ -1,0 +1,31 @@
+The provided reconstruction pipeline is suited for the creatine kinase imaging (CKI)
+as descriped in:
+Widmaier et al., 'Creatine kinase imaging (CKI) for in vivo whole-brain mapping of creatine kinase reaction kinetics', PNAS 2025
+
+Please provide 4 Twix files with each twixfile containing 8 averages of CKI.
+Load or create a dictionary before using the script.
+You can create a dictionary with CreateDict.m.
+Run matlab within the directory of the twix file. Make sure there are named MRF_Data1, MRF_Data2, MRF_Data3, MRF_Data4!
+
+1) Please execute Recon_MultSpiral_Volume32Ch_executable to start.
+2) Give then the .mat file containing the spiral information
+3) Provide after the directory of the twix files MRF.
+4) Give an optional study ID to identify the reconstructed files.
+
+The output will be given as 
+ReconWSVDMRF_'studyID'_32x32].mat containing
+    MRF_WSVD_comb... Coil compined voxel wise signal evolution
+    nSlice... number of slice
+    Nres... resolution in X and Y
+
+maps_'studyID'.mat containing
+    map_KCK... Voxel vise kck values
+    map_Cr... Voxel vise Cr values
+    map_T1... Voxel vise T1 values
+    map_B0... Voxel vise B0 values
+    map_SE... Voxel vise matched signal evolution
+    map_fit... Voxel vise signal evolution
+    mapSNR...  SNR of the complete Signal evolutio fit
+    mapSNRP...  SNR of the PCr fit
+    mapSNRA...  SNR of the ATP fit
+    'KCKM','CrM','T1M','B0M' ... the dictionnary values array od the variables
