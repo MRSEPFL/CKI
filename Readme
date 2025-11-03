@@ -4,7 +4,7 @@ Widmaier et al., 'Creatine kinase imaging (CKI) for in vivo whole-brain mapping 
 
 Please provide 4 Twix files with each twixfile containing 8 averages of CKI.
 Load or create a dictionary before using the script.
-You can create a dictionary with CreateDict.m.
+You can create a dictionary with CreateDict.m or find the CKI dictionary at the corresponding zonedo repository (https://zenodo.org/records/14999289) 
 Run matlab within the directory of the twix file. Make sure there are named MRF_Data1, MRF_Data2, MRF_Data3, MRF_Data4!
 
 1) Please execute Recon_MultSpiral_Volume32Ch_executable to start.
